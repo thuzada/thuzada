@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-label="Arthur Domingos — Desenvolvedor Full Stack">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
+.a{fill:#a855f7;font-size:10.5px}
+.l{fill:#a855f7;font-size:14.0px}
+.v{fill:#e6edf3;font-size:14.0px}
+.p{fill:#a855f7;font-size:14.0px}
+.t{fill:#8b949e;font-size:12px}
+.r{opacity:0;animation:show 0.01s linear forwards}
+@keyframes show{to{opacity:1}}
+@keyframes type{from{width:0}to{width:279.2px}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+#typed{animation:type 1.6s steps(33) 0.4s both}
+.cur{animation:show .01s linear 6.25s forwards, blink 1.1s step-end 6.25s infinite;opacity:0}
+@media (prefers-reduced-motion:reduce){.r,.cur{animation:none;opacity:1}#typed{animation:none;width:279.2px}}
+</style>
+<rect x="0.5" y="0.5" width="919" height="419" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M0.5 10.5a10 10 0 0 1 10-10h899a10 10 0 0 1 10 10v24h-919z" fill="#161b22"/>
+<line x1="0.5" y1="34.5" x2="919.5" y2="34.5" stroke="#30363d"/>
+<circle cx="20" cy="17.0" r="5.5" fill="#484f58"/>
+<circle cx="38" cy="17.0" r="5.5" fill="#484f58"/>
+<circle cx="56" cy="17.0" r="5.5" fill="#484f58"/>
+<text class="t" x="460.0" y="21.0" text-anchor="middle">arthur@dev: ~</text>
+<clipPath id="cp"><rect id="typed" x="40.8" y="48" height="22" width="0"/></clipPath>
+<text class="p" x="24" y="64">$</text>
+<text class="v" x="40.8" y="64" clip-path="url(#cp)">./render --perfil arthur-domingos</text>
+<text class="a r" style="animation-delay:2.300s" x="24" y="92.0" textLength="359.1" lengthAdjust="spacing">                                                .:--=-.  </text>
+<text class="a r" style="animation-delay:2.370s" x="24" y="103.8" textLength="359.1" lengthAdjust="spacing">                               ..:::.           :=*##+:  </text>
+<text class="a r" style="animation-delay:2.440s" x="24" y="115.5" textLength="359.1" lengthAdjust="spacing">                     .-=-===+++**###*+:        :+*###+:  </text>
+<text class="a r" style="animation-delay:2.510s" x="24" y="127.3" textLength="359.1" lengthAdjust="spacing">                   .-+######%#%%%%####*=:.    .=*###*-   </text>
+<text class="a r" style="animation-delay:2.580s" x="24" y="139.0" textLength="359.1" lengthAdjust="spacing">                  :=*####%#*****++**####*+-:...-+***=.   </text>
+<text class="a r" style="animation-delay:2.650s" x="24" y="150.8" textLength="359.1" lengthAdjust="spacing">             .:.:-+*####*=:...    .:+#####*+-.......     </text>
+<text class="a r" style="animation-delay:2.720s" x="24" y="162.6" textLength="359.1" lengthAdjust="spacing">            .-++*#####*-.          :=*####%%*-.          </text>
+<text class="a r" style="animation-delay:2.790s" x="24" y="174.3" textLength="359.1" lengthAdjust="spacing">            .=*####%#*-.         .-+**####*+-.           </text>
+<text class="a r" style="animation-delay:2.860s" x="24" y="186.1" textLength="359.1" lengthAdjust="spacing">             :-------.        .:+**##%%#+-:              </text>
+<text class="a r" style="animation-delay:2.930s" x="24" y="197.8" textLength="359.1" lengthAdjust="spacing">                           .:=*######*=:    ::-=-::::::. </text>
+<text class="a r" style="animation-delay:3.000s" x="24" y="209.6" textLength="359.1" lengthAdjust="spacing">                       ..:=+*#####*+-.     :+*####*****=.</text>
+<text class="a r" style="animation-delay:3.070s" x="24" y="221.4" textLength="359.1" lengthAdjust="spacing">                      .-+*#######+:        :+####%%####+.</text>
+<text class="a r" style="animation-delay:3.140s" x="24" y="233.1" textLength="359.1" lengthAdjust="spacing">                      .:=*#######=:.        :+*###*+=-:. </text>
+<text class="a r" style="animation-delay:3.210s" x="24" y="244.9" textLength="359.1" lengthAdjust="spacing">                        .:-=*##%##*+-:       .-=-:.      </text>
+<text class="a r" style="animation-delay:3.280s" x="24" y="256.6" textLength="359.1" lengthAdjust="spacing">                       .    :-+##%###*+-.                </text>
+<text class="a r" style="animation-delay:3.350s" x="24" y="268.4" textLength="359.1" lengthAdjust="spacing">                   .-+++=:    .:-*######*=-.             </text>
+<text class="a r" style="animation-delay:3.420s" x="24" y="280.2" textLength="359.1" lengthAdjust="spacing">                  :=*####-.      :=*#######*=.           </text>
+<text class="a r" style="animation-delay:3.490s" x="24" y="291.9" textLength="359.1" lengthAdjust="spacing">           ..:::-=*#####*:      :-+########*-.           </text>
+<text class="a r" style="animation-delay:3.560s" x="24" y="303.7" textLength="359.1" lengthAdjust="spacing">       .::==+***###%###*:    .:-+**####**-:.             </text>
+<text class="a r" style="animation-delay:3.630s" x="24" y="315.4" textLength="359.1" lengthAdjust="spacing">    .-=*###########**=-:  .:-+*######*=.                 </text>
+<text class="a r" style="animation-delay:3.700s" x="24" y="327.2" textLength="359.1" lengthAdjust="spacing">    :+#%%%%##*+=-:.      .-+##%%%#+-:                    </text>
+<text class="a r" style="animation-delay:3.770s" x="24" y="339.0" textLength="359.1" lengthAdjust="spacing">    :+####+-:.           :+*####+:                       </text>
+<text class="a r" style="animation-delay:3.840s" x="24" y="350.7" textLength="359.1" lengthAdjust="spacing">   .-+*##*:              :+*###*:                        </text>
+<text class="a r" style="animation-delay:3.910s" x="24" y="362.5" textLength="359.1" lengthAdjust="spacing">   .:+*##=.              .=+##*=.                        </text>
+<text class="a r" style="animation-delay:3.980s" x="24" y="374.2" textLength="359.1" lengthAdjust="spacing">     .::..                ..::.                          </text>
+<text class="r p" style="animation-delay:4.25s" x="423.09999999999997" y="139.0" font-weight="bold">arthur@dev</text>
+<text class="r l" style="animation-delay:4.43s" x="423.09999999999997" y="161.0">──────────────────────────────────</text>
+<text class="r" style="animation-delay:4.61s" x="423.09999999999997" y="183.0"><tspan class="l">Nome       </tspan><tspan class="v">Arthur Domingos</tspan></text>
+<text class="r" style="animation-delay:4.79s" x="423.09999999999997" y="205.0"><tspan class="l">Cargo      </tspan><tspan class="v">Desenvolvedor Full Stack · Teknisa</tspan></text>
+<text class="r" style="animation-delay:4.97s" x="423.09999999999997" y="227.0"><tspan class="l">Formação   </tspan><tspan class="v">Engenharia de Software · PUC Minas</tspan></text>
+<text class="r" style="animation-delay:5.15s" x="423.09999999999997" y="249.0"><tspan class="l">Front-end  </tspan><tspan class="v">Vue 3 · TypeScript · Vuetify</tspan></text>
+<text class="r" style="animation-delay:5.33s" x="423.09999999999997" y="271.0"><tspan class="l">Back-end   </tspan><tspan class="v">Node.js · Java · Python</tspan></text>
+<text class="r" style="animation-delay:5.51s" x="423.09999999999997" y="293.0"><tspan class="l">IA         </tspan><tspan class="v">RAG · LangChain · Qdrant · OpenAI</tspan></text>
+<text class="r" style="animation-delay:5.69s" x="423.09999999999997" y="315.0"><tspan class="l">Trajetória </tspan><tspan class="v">Suporte de TI (PRF) → Full Stack</tspan></text>
+<text class="r" style="animation-delay:5.87s" x="423.09999999999997" y="337.0"><tspan class="l">Site       </tspan><tspan class="v">arthurdomingos.dev</tspan></text>
+<text class="p r" style="animation-delay:6.25s" x="423.09999999999997" y="373.0">$</text>
+<rect class="cur" x="439.9" y="360.0" width="8.4" height="16" fill="#e6edf3"/>
+</svg>
