@@ -14,6 +14,18 @@
 
 ---
 
+## 🚀 Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| 📄 **[Extrator de Contratos com IA](https://github.com/thuzada/Extrator_de_contrato_IA)** | Extrai dados estruturados de contratos públicos em PDF (inclusive escaneados) com LLM, e mede a precisão campo a campo contra os dados oficiais do PNCP | Python · LangChain · Gemini · Pydantic |
+| 📘 **[DayUp](https://github.com/thuzada/Dayup)** | Gerenciador de tarefas full stack com recomendações por machine learning, em três serviços integrados | Next.js · TypeScript · Java · PostgreSQL · Flask · scikit-learn |
+| 💼 **[Portfólio](https://github.com/thuzada/LAB1-DIW)** · [ver online](https://www.arthurdomingos.dev/) | SPA bilíngue com formulário de contato sem back-end, publicada na Vercel | React · Vite · EmailJS |
+| 📊 **[Dashboard de Linguagens](https://github.com/thuzada/Site-de-Dashboards-com-API-s)** | Painel de vagas, salários e popularidade de linguagens com dados do Stack Overflow Survey e da API Adzuna | Flask · pandas · Chart.js |
+| ☁️ **[ClimaAPI](https://github.com/thuzada/ClimaApi)** | API REST que consome a Open-Meteo e expõe a previsão do tempo | Java · Spring Boot |
+
+---
+
 ## 🛠️ Stacks
 
 <div align="center">
