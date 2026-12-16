@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="458" viewBox="0 0 920 458" role="img" aria-label="Arthur Domingos — Desenvolvedor Full Stack">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="458" viewBox="0 0 920 458" role="img" aria-label="Arthur Domingos — AI Engineer">
 <style>
 text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace;white-space:pre}
 .a{fill:#a855f7;font-size:9.0px}
@@ -8,11 +8,11 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 .t{fill:#8b949e;font-size:12px}
 .r{opacity:0;animation:show 0.01s linear forwards}
 @keyframes show{to{opacity:1}}
-@keyframes type{from{width:0}to{width:279.2px}}
+@keyframes type{from{width:0}to{width:287.6px}}
 @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
-#typed{animation:type 1.6s steps(33) 0.4s both}
-.cur{animation:show .01s linear 6.81s forwards, blink 1.1s step-end 6.81s infinite;opacity:0}
-@media (prefers-reduced-motion:reduce){.r,.cur{animation:none;opacity:1}#typed{animation:none;width:279.2px}}
+#typed{animation:type 1.6s steps(34) 0.4s both}
+.cur{animation:show .01s linear 6.63s forwards, blink 1.1s step-end 6.63s infinite;opacity:0}
+@media (prefers-reduced-motion:reduce){.r,.cur{animation:none;opacity:1}#typed{animation:none;width:287.6px}}
 </style>
 <rect x="0.5" y="0.5" width="919" height="457" rx="10" fill="#0d1117" stroke="#30363d"/>
 <path d="M0.5 10.5a10 10 0 0 1 10-10h899a10 10 0 0 1 10 10v24h-919z" fill="#161b22"/>
@@ -23,7 +23,7 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text class="t" x="460.0" y="21.0" text-anchor="middle">arthur@dev: ~</text>
 <clipPath id="cp"><rect id="typed" x="40.8" y="48" height="22" width="0"/></clipPath>
 <text class="p" x="24" y="64">$</text>
-<text class="v" x="40.8" y="64" clip-path="url(#cp)">./render --perfil arthur-domingos</text>
+<text class="v" x="40.8" y="64" clip-path="url(#cp)">./render --profile arthur-domingos</text>
 <text class="a r" style="animation-delay:2.300s" x="24" y="92.0" textLength="383.4" lengthAdjust="spacing">                                                             ....      </text>
 <text class="a r" style="animation-delay:2.370s" x="24" y="102.1" textLength="383.4" lengthAdjust="spacing">                                                             =-:.      </text>
 <text class="a r" style="animation-delay:2.440s" x="24" y="112.2" textLength="383.4" lengthAdjust="spacing">                                           .###*:           *%#+:      </text>
@@ -54,16 +54,15 @@ text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',mo
 <text class="a r" style="animation-delay:4.400s" x="24" y="394.4" textLength="383.4" lengthAdjust="spacing">                                                        .=*###%%#-     </text>
 <text class="a r" style="animation-delay:4.470s" x="24" y="404.5" textLength="383.4" lengthAdjust="spacing">                                                           :+*##@@*    </text>
 <text class="a r" style="animation-delay:4.540s" x="24" y="414.6" textLength="383.4" lengthAdjust="spacing">                                                            :==+++:    </text>
-<text class="r p" style="animation-delay:4.81s" x="447.4" y="158.3" font-weight="bold">arthur@dev</text>
-<text class="r l" style="animation-delay:4.99s" x="447.4" y="180.3">──────────────────────────────────</text>
-<text class="r" style="animation-delay:5.17s" x="447.4" y="202.3"><tspan class="l">Nome       </tspan><tspan class="v">Arthur Domingos</tspan></text>
-<text class="r" style="animation-delay:5.35s" x="447.4" y="224.3"><tspan class="l">Cargo      </tspan><tspan class="v">Desenvolvedor Full Stack · Teknisa</tspan></text>
-<text class="r" style="animation-delay:5.53s" x="447.4" y="246.3"><tspan class="l">Formação   </tspan><tspan class="v">Engenharia de Software · PUC Minas</tspan></text>
-<text class="r" style="animation-delay:5.71s" x="447.4" y="268.3"><tspan class="l">Front-end  </tspan><tspan class="v">Vue 3 · TypeScript · Vuetify</tspan></text>
-<text class="r" style="animation-delay:5.89s" x="447.4" y="290.3"><tspan class="l">Back-end   </tspan><tspan class="v">Node.js · Java · Python</tspan></text>
-<text class="r" style="animation-delay:6.07s" x="447.4" y="312.3"><tspan class="l">IA         </tspan><tspan class="v">RAG · LangChain · Qdrant · OpenAI</tspan></text>
-<text class="r" style="animation-delay:6.25s" x="447.4" y="334.3"><tspan class="l">Trajetória </tspan><tspan class="v">Suporte de TI (PRF) → Full Stack</tspan></text>
-<text class="r" style="animation-delay:6.43s" x="447.4" y="356.3"><tspan class="l">Site       </tspan><tspan class="v">arthurdomingos.dev</tspan></text>
-<text class="p r" style="animation-delay:6.81s" x="447.4" y="392.3">$</text>
-<rect class="cur" x="464.2" y="379.3" width="8.4" height="16" fill="#e6edf3"/>
+<text class="r p" style="animation-delay:4.81s" x="447.4" y="169.3" font-weight="bold">arthur@dev</text>
+<text class="r l" style="animation-delay:4.99s" x="447.4" y="191.3">──────────────────────────────────</text>
+<text class="r" style="animation-delay:5.17s" x="447.4" y="213.3"><tspan class="l">Name       </tspan><tspan class="v">Arthur Domingos</tspan></text>
+<text class="r" style="animation-delay:5.35s" x="447.4" y="235.3"><tspan class="l">Role       </tspan><tspan class="v">AI Engineer</tspan></text>
+<text class="r" style="animation-delay:5.53s" x="447.4" y="257.3"><tspan class="l">Education  </tspan><tspan class="v">Software Engineering · PUC Minas</tspan></text>
+<text class="r" style="animation-delay:5.71s" x="447.4" y="279.3"><tspan class="l">Front-end  </tspan><tspan class="v">Vue 3 · TypeScript · Vuetify</tspan></text>
+<text class="r" style="animation-delay:5.89s" x="447.4" y="301.3"><tspan class="l">Back-end   </tspan><tspan class="v">Node.js · Java · Python</tspan></text>
+<text class="r" style="animation-delay:6.07s" x="447.4" y="323.3"><tspan class="l">AI         </tspan><tspan class="v">RAG · LangChain · Qdrant · OpenAI</tspan></text>
+<text class="r" style="animation-delay:6.25s" x="447.4" y="345.3"><tspan class="l">Website    </tspan><tspan class="v">arthurdomingos.dev</tspan></text>
+<text class="p r" style="animation-delay:6.63s" x="447.4" y="381.3">$</text>
+<rect class="cur" x="464.2" y="368.3" width="8.4" height="16" fill="#e6edf3"/>
 </svg>
