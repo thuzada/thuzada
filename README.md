@@ -34,11 +34,11 @@ HEAD →  wip: próximo commit...
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| 📄 **[extrator-de-contratos-ia](https://github.com/thuzada/Extrator_de_contrato_IA)** | Lê contratos públicos em PDF (até escaneados) com LLM e **se avalia sozinho**, campo a campo, contra os dados oficiais do PNCP | Python · LangChain · Gemini · Pydantic |
-| 📘 **[dayup](https://github.com/thuzada/Dayup)** | Gerenciador de tarefas com recomendações por machine learning: três serviços conversando entre si | Next.js · Java · PostgreSQL · Flask · scikit-learn |
-| 💼 **[portfolio](https://github.com/thuzada/LAB1-DIW)** · [`online ↗`](https://www.arthurdomingos.dev/) | SPA bilíngue com formulário de contato sem back-end | React · Vite · EmailJS |
-| 📊 **[dashboard-linguagens](https://github.com/thuzada/Site-de-Dashboards-com-API-s)** | Vagas, salários e popularidade de linguagens com dados reais | Flask · pandas · Chart.js |
-| ☁️ **[clima-api](https://github.com/thuzada/ClimaApi)** | API REST que consome a Open-Meteo | Java · Spring Boot |
+| **[extrator-de-contratos-ia](https://github.com/thuzada/Extrator_de_contrato_IA)** | Lê contratos públicos em PDF (até escaneados) com LLM e **se avalia sozinho**, campo a campo, contra os dados oficiais do PNCP | Python · LangChain · Gemini · Pydantic |
+| **[dayup](https://github.com/thuzada/Dayup)** | Gerenciador de tarefas com recomendações por machine learning: três serviços conversando entre si | Next.js · Java · PostgreSQL · Flask · scikit-learn |
+| **[portfolio](https://github.com/thuzada/LAB1-DIW)** · [`online ↗`](https://www.arthurdomingos.dev/) | SPA bilíngue com formulário de contato sem back-end | React · Vite · EmailJS |
+| **[dashboard-linguagens](https://github.com/thuzada/Site-de-Dashboards-com-API-s)** | Vagas, salários e popularidade de linguagens com dados reais | Flask · pandas · Chart.js |
+| **[clima-api](https://github.com/thuzada/ClimaApi)** | API REST que consome a Open-Meteo | Java · Spring Boot |
 
 ```bash
 $ git status
