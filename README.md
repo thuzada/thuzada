@@ -5,29 +5,29 @@
 ```ts
 // arthur.ts
 const arthur = {
-  cargo:      "Desenvolvedor Full Stack @ Teknisa",
-  formacao:   "Engenharia de Software @ PUC Minas (2024–2028)",
-  diaADia:    ["Vue 3", "TypeScript", "Vuetify", "Node.js"],
-  focoAtual:  "assistente de IA com RAG (LangChain + Qdrant + OpenAI)",
-  filosofia:  "IA boa é IA que dá pra medir, não só pra demonstrar",
-  funFact:    "comecei formatando máquina no suporte de TI da PRF",
+  cargo: "Dev Full Stack @ Teknisa",
+  curso: "Eng. de Software @ PUC Minas",
+  stack: ["Vue 3", "TypeScript", "Node.js"],
+  foco: "IA com RAG: LangChain + Qdrant",
+  lema: "IA boa é IA que dá pra medir",
+  funFact: "comecei no suporte de TI da PRF",
 };
-
-export default arthur;
 ```
 
-### `$ git log --oneline --reverse carreira`
+### `$ git log --reverse carreira`
 
 ```bash
-3f9a1c2  init: começa Engenharia de Software na PUC Minas                 # 2024
-7b2e8d4  feat: estágio de TI na Polícia Rodoviária Federal                # 2024–2025
-         └─ suporte, diagnóstico de rede e confiabilidade de sistemas
-c41d9f0  feat: estágio full stack na Teknisa                              # 2025
-         └─ migração de componentes de um framework interno: Vue 2 → Vue 3
-e85a3b7  feat: efetivado como dev full stack júnior                       # 2025–hoje
-         └─ componentes para plataforma No-Code, APIs em Node.js
-         └─ assistente de IA com arquitetura RAG
-HEAD →   wip: próximo commit em andamento...
+3f9a1c2 init: Eng. de Software, PUC Minas
+        (2024)
+7b2e8d4 feat: estágio de TI na PRF
+        (2024–25) suporte, redes e
+        confiabilidade de sistemas
+c41d9f0 feat: estágio full stack, Teknisa
+        (2025) migração Vue 2 → Vue 3
+e85a3b7 feat: efetivado como dev júnior
+        (2025–hoje) No-Code, APIs Node
+        e assistente de IA com RAG
+HEAD →  wip: próximo commit...
 ```
 
 ### `$ ls ~/projetos --destaque`
@@ -42,8 +42,8 @@ HEAD →   wip: próximo commit em andamento...
 
 ```bash
 $ git status
-# A maior parte do que escrevo no trabalho vive em repositórios privados.
-# O que está aqui são projetos pessoais e da faculdade.
+# código do trabalho: repositórios privados
+# aqui: projetos pessoais e da faculdade
 ```
 
 ### `$ cat stack.txt`
@@ -69,8 +69,8 @@ $ git status
 ### `$ ./contato.sh`
 
 ```bash
-> Aberto a conversas sobre desenvolvimento full stack e IA aplicada.
-> Escolha um canal:
+> aberto a conversas sobre full stack
+> e IA aplicada. escolha um canal:
 ```
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arthuraugust0/)
